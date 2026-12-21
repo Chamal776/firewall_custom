@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Aegira backup each morning
+
+[Timer]
+OnCalendar=*-*-* 02:30:00
+Persistent=true
+Unit=aegira-backup.service
+
+[Install]
+WantedBy=timers.target

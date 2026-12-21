@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.sqlite3
+*.aegbackup
+*.tar.gz
+*.key
+*.crt
+auth.json
+policy.json
+backup-passphrase
+*credentials*
+.env
+.env.*
+*.zip
+

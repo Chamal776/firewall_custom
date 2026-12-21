@@ -1,0 +1,8 @@
+[Unit]
+Description=Aegira encrypted daily backup to mounted network share
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/firewallcentral/aegira-backup-daily.sh

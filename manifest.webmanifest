@@ -1,0 +1,25 @@
+{
+  "name": "Aegira",
+  "short_name": "Aegira",
+  "description": "The Guardian Of Every Connection",
+  "start_url": "/login",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080f1e",
+  "theme_color": "#0b1729",
+  "icons": [
+    {
+      "src": "/aegira-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/aegira-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "/aegira"
+}

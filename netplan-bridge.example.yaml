@@ -1,0 +1,23 @@
+# Example ONLY: apply at the physical console after checking NIC roles and gateway.
+# Remove or disable conflicting Netplan declarations for these NICs first.
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp3s0:
+      dhcp4: false
+      dhcp6: false
+    enp4s0:
+      dhcp4: false
+      dhcp6: false
+  bridges:
+    br0:
+      interfaces: [enp3s0, enp4s0]
+      addresses: [10.5.200.200/16, 10.5.200.201/16]
+      routes:
+        - to: default
+          via: REPLACE_WITH_YOUR_REAL_GATEWAY_IP
+      nameservers:
+        addresses: [208.67.222.222, 208.67.220.220]
+      parameters:
+        stp: false
