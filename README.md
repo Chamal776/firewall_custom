@@ -1,6 +1,6 @@
 # Aegira Stable 1.5.0
 
-Complete source and fresh installer for the pre-VPN Aegira transparent firewall. Start with [README-START-HERE.md](README-START-HERE.md). The firewall bridges `enp3s0` (upstream) and `enp4s0` (protected) through `br0`. The management and DNS addresses are `10.5.200.200/16` and `10.5.200.201/16`.
+Complete source and fresh installer for the pre-VPN Aegira transparent firewall. Start with the **[Installation And Rollback Guide](INSTALL.md)**. Download the [stable ZIP](https://github.com/Chamal776/firewall_custom/raw/refs/heads/stable/Aegira_Stable_Full_v1.5.0.zip) for Windows deployment. The firewall bridges `enp3s0` (upstream) and `enp4s0` (protected) through `br0`. The management and DNS addresses are `10.5.200.200/16` and `10.5.200.201/16`.
 
 This repository contains application code and sample network settings, not passwords, TLS keys, private device data, or an operating system image. The installer requires a clean Ubuntu host with the original bridge configured and verified. Changed hardware may have different NIC names; review every interface reference first.
 
